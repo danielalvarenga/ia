@@ -1,5 +1,12 @@
 # 14 — RAG Avançado: Hybrid Search, Re-ranking e Avaliação
 
+> **Fase**: Fase 3 — RAG &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: avançado &nbsp;·&nbsp; **Pré-requisitos**: 13
+>
+> **Você aprende**: Hybrid search, re-ranking, query rewriting, self-RAG, avaliação
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Por que esta etapa importa
 
 RAG ingênuo (vetorial puro + top-K + concatenar) funciona em demos. Em produção, ele falha em casos como:

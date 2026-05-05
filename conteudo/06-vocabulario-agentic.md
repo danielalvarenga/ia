@@ -1,5 +1,12 @@
 # 06 — Vocabulário Agentic
 
+> **Fase**: Fase 1 — Fundamentos &nbsp;·&nbsp; **Leitura**: 25min &nbsp;·&nbsp; **Nível**: introdutório &nbsp;·&nbsp; **Pré-requisitos**: 04
+>
+> **Você aprende**: Vocabulário agentic ativo: agente, tool, skill, MCP, subagent
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 > Glossário ativo dos termos que aparecem o tempo todo em discussões de IA hoje. Leia este antes de implementar qualquer coisa na Fase 4.
 
 ## Conceitos centrais

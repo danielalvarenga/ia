@@ -1,5 +1,12 @@
 # 07 — Prompt Engineering
 
+> **Fase**: Fase 2 — LLM básico &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 04, 05
+>
+> **Você aprende**: Técnicas, padrões e anti-padrões de prompts
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Prompt engineering** é a prática de **estruturar a entrada para um LLM** de modo a obter saídas mais precisas, consistentes e úteis. Inclui escolha de formato, instruções, exemplos, restrições e convenções específicas do modelo.

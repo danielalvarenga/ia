@@ -1,5 +1,12 @@
 # 22 — Segurança e Guardrails
 
+> **Fase**: Fase 5 — Produção &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: avançado &nbsp;·&nbsp; **Pré-requisitos**: 08, 15
+>
+> **Você aprende**: Prompt injection, defesas em camadas, guardrails
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **Guardrails**: validações **antes ou depois** de chamadas ao LLM, que bloqueiam ou sanitizam input/output, impondo políticas.

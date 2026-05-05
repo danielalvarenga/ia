@@ -1,5 +1,12 @@
 # 05 — Parâmetros de Geração
 
+> **Fase**: Fase 1 — Fundamentos &nbsp;·&nbsp; **Leitura**: 20min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 04
+>
+> **Você aprende**: Temperature, top_p, top_k, penalties — quando ajustar cada um
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 Parâmetros que controlam **como** o LLM amostra o próximo token a partir da distribuição de probabilidade prevista. Influenciam **criatividade, determinismo, formato e custo** das respostas.

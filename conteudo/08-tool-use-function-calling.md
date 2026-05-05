@@ -1,5 +1,12 @@
 # 08 — Tool Use / Function Calling
 
+> **Fase**: Fase 2 — LLM básico &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 07
+>
+> **Você aprende**: Como o LLM chama funções e como você responde de volta
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Tool use** (ou **function calling**) é o mecanismo pelo qual um LLM, em vez de responder texto livre, **emite uma chamada estruturada** para uma função externa. O sistema executa a função e devolve o resultado ao modelo, que pode então usar o resultado para gerar a resposta final ou chamar mais tools.

@@ -1,5 +1,12 @@
 # 09 — Streaming, Erros e Resiliência
 
+> **Fase**: Fase 2 — LLM básico &nbsp;·&nbsp; **Leitura**: 25min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 08
+>
+> **Você aprende**: Streaming, retries, rate limits, observability básica
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **Streaming**: receber a resposta do LLM **token a token** (ou em chunks pequenos), em vez de esperar a resposta completa.

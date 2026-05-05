@@ -1,5 +1,12 @@
 # 10 — Structured Output
 
+> **Fase**: Fase 2 — LLM básico &nbsp;·&nbsp; **Leitura**: 25min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 08
+>
+> **Você aprende**: JSON mode, schemas, validação e quando vale a pena
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Structured output** é a capacidade de garantir que a saída de um LLM siga um **formato estrutural específico** (JSON, com schema definido), em vez de texto livre.

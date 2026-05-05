@@ -1,5 +1,12 @@
 # 01 — Fundamentos: IA, ML, DL, LLM
 
+> **Fase**: Fase 1 — Fundamentos &nbsp;·&nbsp; **Leitura**: 20min &nbsp;·&nbsp; **Nível**: introdutório &nbsp;·&nbsp; **Pré-requisitos**: —
+>
+> **Você aprende**: Diferenças entre IA, ML, DL e LLM e como se relacionam
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **IA (Inteligência Artificial)**: campo amplo que estuda como fazer máquinas executarem tarefas que tipicamente requerem inteligência humana. Inclui sistemas baseados em regras, busca, planejamento e aprendizado.

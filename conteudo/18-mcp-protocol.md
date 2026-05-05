@@ -1,5 +1,12 @@
 # 18 — MCP (Model Context Protocol)
 
+> **Fase**: Fase 4 — Agentes &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 15
+>
+> **Você aprende**: Model Context Protocol em detalhe, com cliente/servidor em Go
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **MCP (Model Context Protocol)** é um padrão aberto, criado pela Anthropic em 2024, para **expor tools, resources e prompts** entre LLM hosts (clientes) e servidores. Resolve o problema "cada IDE/app tem sua própria forma de plugar tools".

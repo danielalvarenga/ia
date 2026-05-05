@@ -1,5 +1,12 @@
 # 04 — Tokens, Embeddings e Janela de Contexto
 
+> **Fase**: Fase 1 — Fundamentos &nbsp;·&nbsp; **Leitura**: 25min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 03
+>
+> **Você aprende**: O que são tokens, embeddings e janela de contexto na prática
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **Token**: unidade mínima processada por um LLM. Pode ser uma palavra, sub-palavra, caractere ou símbolo. Um texto vira uma sequência de tokens via **tokenizer**.

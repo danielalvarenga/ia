@@ -1,5 +1,12 @@
 # A2 — Cheatsheet de Bibliotecas Go para IA
 
+> **Fase**: Apêndice &nbsp;·&nbsp; **Leitura**: consulta &nbsp;·&nbsp; **Nível**: referência &nbsp;·&nbsp; **Pré-requisitos**: —
+>
+> **Você aprende**: Bibliotecas Go para IA: SDKs, snippets, padrões
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 Referência rápida das libs Go usadas no plano. Sempre verifique versão atual antes de usar.
 
 ## SDK Anthropic (Claude)

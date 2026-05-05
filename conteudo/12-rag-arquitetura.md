@@ -1,5 +1,12 @@
 # 12 — RAG: Arquitetura
 
+> **Fase**: Fase 3 — RAG &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 11
+>
+> **Você aprende**: Arquitetura completa de RAG: chunking, indexação, recuperação
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **RAG (Retrieval-Augmented Generation)** é um padrão arquitetural onde o LLM **recupera trechos relevantes** de uma base de conhecimento externa **antes de responder**, usando esses trechos como contexto.

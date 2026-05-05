@@ -1,5 +1,12 @@
 # 02 — Redes Neurais Essenciais
 
+> **Fase**: Fase 1 — Fundamentos &nbsp;·&nbsp; **Leitura**: 25min &nbsp;·&nbsp; **Nível**: introdutório &nbsp;·&nbsp; **Pré-requisitos**: 01
+>
+> **Você aprende**: O suficiente sobre redes neurais sem cair em matemática
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 Uma **rede neural** é uma função matemática composta por **camadas de operações lineares** (multiplicações de matrizes) intercaladas com **funções não-lineares** (ativações). Os parâmetros (pesos) são ajustados via **gradiente descendente** para minimizar uma função de **perda** (loss).

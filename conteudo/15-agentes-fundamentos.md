@@ -1,5 +1,12 @@
 # 15 — Agentes: Fundamentos
 
+> **Fase**: Fase 4 — Agentes &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 06, 08
+>
+> **Você aprende**: O que é um agente e padrões (ReAct, Plan-Execute, Reflexion)
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 Um **agente** é um sistema onde um LLM **orquestra dinamicamente seu próprio fluxo de trabalho**, escolhendo quais ações tomar (via tools) com base em estado atual, em loop, até atingir um objetivo ou esgotar recursos.

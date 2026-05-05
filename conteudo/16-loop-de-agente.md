@@ -1,5 +1,12 @@
 # 16 — Loop de Agente
 
+> **Fase**: Fase 4 — Agentes &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 15
+>
+> **Você aprende**: Anatomia do loop: estado, iterações, parada, erros
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 O **loop de agente** é a estrutura recorrente que: chama o LLM com o estado atual, executa quaisquer tools que o LLM solicitou, anexa resultados ao histórico, e repete até atingir condição de parada.

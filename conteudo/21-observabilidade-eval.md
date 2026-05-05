@@ -1,5 +1,12 @@
 # 21 — Observabilidade e Avaliação
 
+> **Fase**: Fase 5 — Produção &nbsp;·&nbsp; **Leitura**: 35min &nbsp;·&nbsp; **Nível**: avançado &nbsp;·&nbsp; **Pré-requisitos**: 16
+>
+> **Você aprende**: Tracing, métricas, eval datasets e regression
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **Observabilidade**: capacidade de **inspecionar e diagnosticar** o comportamento do sistema LLM em produção via logs, métricas e traces.

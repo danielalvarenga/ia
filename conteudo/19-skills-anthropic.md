@@ -1,5 +1,12 @@
 # 19 — Skills (Anthropic)
 
+> **Fase**: Fase 4 — Agentes &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 18
+>
+> **Você aprende**: Skills: o que são, como funcionam, quando usar vs tools
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Skill** (no contexto Anthropic, 2025) é um pacote auto-contido, **carregável sob demanda** por um agente, que expande suas capacidades. Uma skill contém:

@@ -1,5 +1,12 @@
 # 11 — Embeddings em Profundidade
 
+> **Fase**: Fase 3 — RAG &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 04
+>
+> **Você aprende**: Como embeddings funcionam, similaridade, custo e provedores
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Embedding de texto** é um **vetor denso de números reais** que representa o significado semântico de um trecho de texto. Textos semanticamente similares produzem vetores próximos no espaço.

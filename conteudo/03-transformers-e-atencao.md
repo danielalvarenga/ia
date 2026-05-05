@@ -1,5 +1,12 @@
 # 03 — Transformers e Atenção
 
+> **Fase**: Fase 1 — Fundamentos &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: introdutório &nbsp;·&nbsp; **Pré-requisitos**: 02
+>
+> **Você aprende**: Como Transformers e atenção fazem GPT/Claude funcionar
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Transformer** é uma arquitetura de rede neural introduzida em 2017 ("Attention Is All You Need") que processa sequências usando o mecanismo de **atenção** em vez de recorrência. É a base de todos os LLMs modernos: GPT, Claude, Llama, Gemini.

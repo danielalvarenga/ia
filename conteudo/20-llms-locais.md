@@ -1,5 +1,12 @@
 # 20 — LLMs Locais: Ollama, Quantização e Trade-offs
 
+> **Fase**: Fase 5 — Produção &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 04
+>
+> **Você aprende**: Ollama, quantização, trade-offs, integração via Go
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Local LLM** = rodar um modelo (foundation ou fine-tuned) na sua máquina ou infra própria, sem chamar APIs externas. Tipicamente via runtimes como **Ollama**, **llama.cpp** (CPU/GPU/Metal), ou **vLLM** (servidores GPU).

@@ -1,5 +1,12 @@
 # 17 — Multi-Agent e Subagents
 
+> **Fase**: Fase 4 — Agentes &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: avançado &nbsp;·&nbsp; **Pré-requisitos**: 16
+>
+> **Você aprende**: Orchestrator-workers, subagents, quando vale e quando não
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **Multi-agent system**: arquitetura com **múltiplos agentes** (LLMs + tools + loops próprios) coordenando para resolver uma tarefa.

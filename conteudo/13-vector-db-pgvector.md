@@ -1,5 +1,12 @@
 # 13 — Vector DB: pgvector e Alternativas
 
+> **Fase**: Fase 3 — RAG &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 12
+>
+> **Você aprende**: pgvector na prática, índices HNSW/IVFFlat, alternativas
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 **Vector database** é um sistema otimizado para **armazenar vetores densos** e responder consultas de **similaridade** (top-K mais próximos) com baixa latência, mesmo com milhões/bilhões de vetores.

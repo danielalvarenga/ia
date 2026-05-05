@@ -1,5 +1,12 @@
 # A1 — Glossário
 
+> **Fase**: Apêndice &nbsp;·&nbsp; **Leitura**: consulta &nbsp;·&nbsp; **Nível**: referência &nbsp;·&nbsp; **Pré-requisitos**: —
+>
+> **Você aprende**: Lookup completo de termos com links para os docs
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 Glossário consolidado dos termos usados ao longo do conteúdo. Em ordem alfabética. Cada termo aponta para o(s) doc(s) onde é tratado em profundidade.
 
 ## A

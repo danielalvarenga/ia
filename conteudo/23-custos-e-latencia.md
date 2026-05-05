@@ -1,5 +1,12 @@
 # 23 — Engenharia de Custos e Latência
 
+> **Fase**: Fase 5 — Produção &nbsp;·&nbsp; **Leitura**: 30min &nbsp;·&nbsp; **Nível**: aplicado &nbsp;·&nbsp; **Pré-requisitos**: 04, 05, 09
+>
+> **Você aprende**: Engenharia de custo e latência em LLMs e agentes
+
+[← Índice](./README.md) &nbsp;·&nbsp; [↑ README do repo](../README.md)
+
+
 ## Definição precisa
 
 - **Custo**: gasto monetário por chamada/usuário/feature, dominado por tokens consumidos.
