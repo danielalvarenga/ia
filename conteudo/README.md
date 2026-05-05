@@ -2,6 +2,10 @@
 
 Material didático auto-suficiente em PT-BR. Cada documento cobre um conceito do `PLAN.md` com profundidade adequada a um dev sênior, sem buracos de coelho matemáticos.
 
+> 📚 **Quer uma jornada guiada e explicativa pelos 25 docs?** Veja [`TRILHA.md`](./TRILHA.md) — explica o porquê de cada doc, conexões entre eles e perguntas de checkpoint.
+>
+> Este `README.md` é o **índice de referência**. Use a `TRILHA.md` para leitura sequencial.
+
 > Os snippets de código são **ilustrativos**. A implementação do DevAssist é sua, conforme [`../AGENTS.md`](../AGENTS.md).
 
 ---
@@ -123,11 +127,14 @@ Legenda:
 
 ## Como ler
 
-### 📚 Leitura linear (recomendado)
-Acompanhe o `PLAN.md`. Cada doc mapeia para 1-2 dias de estudo dentro da semana correspondente.
+### 🧭 Trilha guiada (recomendado)
+Use [`TRILHA.md`](./TRILHA.md) — explica a jornada conceito a conceito, com conexões e perguntas de checkpoint.
+
+### 📚 Leitura linear acompanhando o plano
+Siga o `PLAN.md`. Cada doc mapeia para 1-2 dias de estudo dentro da semana correspondente.
 
 ### 🎯 Leitura sob demanda
-Use o índice como referência durante implementação. Bookmark os apêndices.
+Use o índice acima como referência durante implementação. Bookmark os apêndices.
 
 ### 🔄 Releitura na Fase 4
 Os documentos 15-19 ganham profundidade quando você for implementar. Releia.

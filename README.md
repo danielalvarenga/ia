@@ -10,13 +10,14 @@ Repositório de estudo estruturado: do "o que é um token?" até multi-agent + M
 
 | Se você quer... | Vá para |
 |-----------------|---------|
+| **Trilha guiada de estudo** (jornada explicativa) | [`conteudo/TRILHA.md`](./conteudo/TRILHA.md) ⭐ |
 | Ver o roteiro completo | [`PLAN.md`](./PLAN.md) |
 | Estudar conceito por conceito | [`conteudo/`](./conteudo/) (25 documentos) |
 | Entender como interagir com a IA tutora | [`AGENTS.md`](./AGENTS.md) |
 | Lookup rápido de termos | [`GLOSSARIO.md`](./GLOSSARIO.md) |
 | Acompanhar seu progresso | [`STUDY-LOG.md`](./STUDY-LOG.md) |
 
-> 📖 **Primeira vez?** Leia esta página até o fim, depois abra [`PLAN.md`](./PLAN.md), depois comece pelo [doc 01](./conteudo/01-fundamentos-ia-ml-dl-llm.md).
+> 📖 **Primeira vez?** Comece pela [`TRILHA.md`](./conteudo/TRILHA.md) — é o guia narrado que conecta tudo. Depois use o [`PLAN.md`](./PLAN.md) para o ritmo semanal.
 
 ---
 
@@ -58,7 +59,8 @@ ia/
 ├── GLOSSARIO.md         ← lookup rápido de termos
 ├── STUDY-LOG.md         ← template de diário de estudo
 └── conteudo/            ← 25 documentos didáticos (PT-BR)
-    ├── README.md        ← índice e trilha de leitura
+    ├── README.md        ← índice de referência
+    ├── TRILHA.md        ← jornada guiada e explicativa ⭐
     ├── 01-…05           ← Fase 1: fundamentos
     ├── 06-…10           ← Fase 2: prompts, tools, streaming
     ├── 11-…14           ← Fase 3: RAG, embeddings, pgvector
